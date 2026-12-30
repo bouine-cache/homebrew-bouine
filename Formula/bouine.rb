@@ -1,17 +1,17 @@
 class Bouine < Formula
   desc "Cloud-native HTTP cache in Go — RFC 9111 compliant, zero-alloc hit path"
   homepage "https://github.com/bouine-cache/bouine"
-  version "0.8.1"
+  version "0.9.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/bouine-cache/bouine/releases/download/v#{version}/bouine-v#{version}-darwin-arm64"
-      sha256 "20e17761a4acc7678f2c4b74ddc244c151979d741b4e73787cf424faf5449e2d"
+      sha256 "567fcc75e6f03fcce8be53c66589027098d05ec3909ba47c0bb1e7442baccaa6"
     end
     on_intel do
       url "https://github.com/bouine-cache/bouine/releases/download/v#{version}/bouine-v#{version}-darwin-amd64"
-      sha256 "d3d8372b6580c4330a2bf04323895e96c001735526347f436dd20855925360a3"
+      sha256 "4417f5c21b8a25327b951dc533a4cb621d65978edafed30175e4dccfff286377"
     end
   end
 
